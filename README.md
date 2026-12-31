@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/deeproy2007/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/deeproy2007/LeetCode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/deeproy2007/LeetCode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/deeproy2007/LeetCode/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/deeproy2007/LeetCode/tree/master/0500-keyboard-row) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/deeproy2007/LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deeproy2007/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
